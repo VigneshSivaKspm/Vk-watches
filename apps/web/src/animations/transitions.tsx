@@ -10,7 +10,7 @@ import { BrandMark } from '../components/common/BrandMark';
 /*
  * Entrance choreography per route. Only opacity + a small translate are used:
  * these run on the GPU. Blur filters and scale/rotate on a whole page force the
- * browser to re-rasterise it every frame, which is what made navigation stutter.
+ * browsers to re-rasterise it every frame, which is what made navigation stutter.
  */
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 const fade = (x = 0, y = 0, duration = 0.4): Variants => ({
